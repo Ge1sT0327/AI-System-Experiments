@@ -1,0 +1,5 @@
+# Python 3.8+
+torch>=1.10.0
+torchvision>=0.11.0
+numpy>=1.19.0
+thop>=0.0.31

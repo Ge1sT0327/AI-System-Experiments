@@ -1,0 +1,8 @@
+# Python packages needed by the CIFAR-10 image classifier experiment.
+# On the supercomputing cluster these are usually already present in the
+# "pytorch" conda environment; install them locally with:
+#   pip install -r requirements.txt
+torch>=1.13
+torchvision>=0.14
+numpy>=1.21
+matplotlib>=3.5

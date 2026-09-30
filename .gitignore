@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Datasets, checkpoints and run artifacts (reproducible, not committed)
+data/
+dataset/
+checkpoints/
+model/
+outputs/
+runs/
+*.pth
+*.pt
+*.wts
+*.engine
+
+# OS files
+.DS_Store
+Thumbs.db

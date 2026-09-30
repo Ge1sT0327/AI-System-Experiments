@@ -1,0 +1,27 @@
+# Jetson Nano / JetPack 4.5 / Python 3.6 environment for YOLOv5 deployment.
+# PyTorch and torchvision have no aarch64 wheels on PyPI: install the NVIDIA
+# wheel and build torchvision from source (see src/environment_setup.md).
+# CUDA, cuDNN, TensorRT and OpenCV are provided by the JetPack 4.5 image.
+
+# --- deep learning framework (installed manually on the Jetson) ---
+# pip3 install torch-1.7.0-cp36-cp36m-linux_aarch64.whl
+# git clone --branch v0.8.1 https://github.com/pytorch/vision.git && cd vision-0.8.1 && python3 setup.py install
+torch==1.7.0
+torchvision==0.8.1
+
+# --- scientific stack ---
+numpy==1.19.4
+scipy==1.5.4
+
+# --- computer vision ---
+# JetPack 4.5 already provides OpenCV 4.1.1; keep it, do not pip-install it.
+opencv-python==4.1.1.26
+
+# --- YOLOv5 runtime dependencies ---
+matplotlib==3.3.4
+PyYAML==5.4.1
+tqdm==4.56.0
+seaborn==0.11.1
+pandas==1.1.5
+requests==2.25.1
+tensorboard==2.4.1

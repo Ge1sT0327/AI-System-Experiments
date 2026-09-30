@@ -1,0 +1,18 @@
+# Task 2: dataset configuration of VOC2007
+# Root directory of the data set, i.e. the folder that holds the
+# train.txt / val.txt image-path files written by voc2yolo.py
+path: ../VOCdevkit/VOC2007
+
+# Image-path txt file of the training set, relative to 'path'
+train: train.txt
+
+# Image-path txt file of the validation set, relative to 'path'
+val: val.txt
+
+# Number of classes
+nc: 20
+
+# Class names, the order defines the class index used by the labels
+names: ['aeroplane', 'bicycle', 'bird', 'boat', 'bottle', 'bus', 'car', 'cat',
+        'chair', 'cow', 'diningtable', 'dog', 'horse', 'person', 'motorbike',
+        'pottedplant', 'sheep', 'sofa', 'train', 'tvmonitor']

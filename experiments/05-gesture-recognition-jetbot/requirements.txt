@@ -1,0 +1,6 @@
+mediapipe
+opencv-contrib-python
+torch
+torchvision
+numpy
+ipywidgets
