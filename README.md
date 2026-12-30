@@ -1,6 +1,11 @@
 # AI System Experiments — Course Repository
 # 人工智能系统实验 —— 课程实验仓库
 
+![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-ee4c2c?logo=pytorch&logoColor=white)
+![YOLOv5](https://img.shields.io/badge/Detection-YOLOv5-00b894)
+![Edge AI](https://img.shields.io/badge/Edge%20AI-Jetson%20Nano%20%2F%20JetBot-76b900?logo=nvidia&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green)
+
 > Six hands-on experiments covering deep-learning training, object detection, model
 > compression, embedded deployment and autonomous driving on a JetBot.
 >
@@ -49,6 +54,7 @@ convolutional classifier and ends with an autonomous driving car:
 ```
 AI-System-Experiments/
 ├── README.md                     # this file / 本文件
+├── LICENSE                       # MIT License
 ├── .gitignore
 ├── docs/                         # original task books (PDF) / 原始任务书
 │   ├── 01-image-classifier-cifar10.pdf
@@ -70,14 +76,14 @@ AI-System-Experiments/
 
 ## 3. Experiments at a Glance / 实验总览
 
-| # | Experiment | 实验 | Platform | Task book | Code |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Image classifier on CIFAR-10 (MyNet CNN) | CIFAR-10 图像分类器 | GPU cluster | [PDF](docs/01-image-classifier-cifar10.pdf) | [src](experiments/01-image-classifier-cifar10/src) |
-| 02 | Object detection with YOLOv5 on VOC2007 | YOLOv5 目标检测 | GPU / cluster | [PDF](docs/02-object-detection-yolov5.pdf) | [src](experiments/02-object-detection-yolov5/src) |
-| 03 | Structured pruning of VGG11 | VGG11 模型剪枝 | GPU | [PDF](docs/03-model-pruning-vgg11.pdf) | [src](experiments/03-model-pruning-vgg11/src) |
-| 04 | Embedded detection on Jetson Nano | 嵌入式目标检测 | Jetson Nano | [PDF](docs/04-embedded-object-detection-jetson.pdf) | [src](experiments/04-embedded-object-detection-jetson/src) |
-| 05 | Gesture recognition on JetBot | 手势识别 | JetBot (Jetson Nano) | [PDF](docs/05-gesture-recognition-jetbot.pdf) | [src](experiments/05-gesture-recognition-jetbot/src) |
-| 06 | Lane-line following on JetBot | 车道线检测自动驾驶 | JetBot (Jetson Nano) | [PDF](docs/06-lane-line-detection-jetbot.pdf) | [src](experiments/06-lane-line-detection-jetbot/src) |
+| # | Experiment | 实验 | Platform | Guide | Task book | Code |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Image classifier on CIFAR-10 (MyNet CNN) | CIFAR-10 图像分类器 | GPU cluster | [README](experiments/01-image-classifier-cifar10/README.md) | [PDF](docs/01-image-classifier-cifar10.pdf) | [src](experiments/01-image-classifier-cifar10/src) |
+| 02 | Object detection with YOLOv5 on VOC2007 | YOLOv5 目标检测 | GPU / cluster | [README](experiments/02-object-detection-yolov5/README.md) | [PDF](docs/02-object-detection-yolov5.pdf) | [src](experiments/02-object-detection-yolov5/src) |
+| 03 | Structured pruning of VGG11 | VGG11 模型剪枝 | GPU | [README](experiments/03-model-pruning-vgg11/README.md) | [PDF](docs/03-model-pruning-vgg11.pdf) | [src](experiments/03-model-pruning-vgg11/src) |
+| 04 | Embedded detection on Jetson Nano | 嵌入式目标检测 | Jetson Nano | [README](experiments/04-embedded-object-detection-jetson/README.md) | [PDF](docs/04-embedded-object-detection-jetson.pdf) | [src](experiments/04-embedded-object-detection-jetson/src) |
+| 05 | Gesture recognition on JetBot | 手势识别 | JetBot (Jetson Nano) | [README](experiments/05-gesture-recognition-jetbot/README.md) | [PDF](docs/05-gesture-recognition-jetbot.pdf) | [src](experiments/05-gesture-recognition-jetbot/src) |
+| 06 | Lane-line following on JetBot | 车道线检测自动驾驶 | JetBot (Jetson Nano) | [README](experiments/06-lane-line-detection-jetbot/README.md) | [PDF](docs/06-lane-line-detection-jetbot.pdf) | [src](experiments/06-lane-line-detection-jetbot/src) |
 
 Every experiment README follows the same bilingual outline: objective,
 background & theory, environment, task list, code structure, how to run, key
@@ -181,12 +187,19 @@ python train.py --data ./dataset
 
 ## 8. References / 参考资料
 
-1. Li, Y., et al. *Evaluating Object Hallucination in Large Vision-Language Models.* (POPE) — background for detection evaluation.
-2. Redmon, J., et al. *You Only Look Once: Unified, Real-Time Object Detection.* CVPR 2016.
-3. Jocher, G., et al. [YOLOv5](https://github.com/ultralytics/yolov5).
-4. Simonyan, K., & Zisserman, A. *Very Deep Convolutional Networks for Large-Scale Image Recognition.* ICLR 2015.
-5. He, K., et al. *Deep Residual Learning for Image Recognition.* CVPR 2016.
-6. Li, H., et al. *Pruning Filters for Efficient ConvNets.* ICLR 2017.
-7. Zhang, F., et al. *MediaPipe Hands: On-device Real-time Hand Tracking.* 2020.
-8. NVIDIA. [JetPack SDK](https://developer.nvidia.com/embedded/jetpack) · [TensorRT](https://developer.nvidia.com/tensorrt).
-9. NVIDIA. [JetBot](https://github.com/NVIDIA-AI-IOT/jetbot).
+1. Krizhevsky, A. *Learning Multiple Layers of Features from Tiny Images.* Technical Report, University of Toronto, 2009. (CIFAR-10)
+2. Everingham, M., et al. *The Pascal Visual Object Classes (VOC) Challenge.* IJCV, 2010.
+3. Redmon, J., et al. *You Only Look Once: Unified, Real-Time Object Detection.* CVPR 2016.
+4. Jocher, G., et al. [YOLOv5](https://github.com/ultralytics/yolov5).
+5. Simonyan, K., & Zisserman, A. *Very Deep Convolutional Networks for Large-Scale Image Recognition.* ICLR 2015.
+6. He, K., et al. *Deep Residual Learning for Image Recognition.* CVPR 2016.
+7. Li, H., et al. *Pruning Filters for Efficient ConvNets.* ICLR 2017.
+8. Zhang, F., et al. *MediaPipe Hands: On-device Real-time Hand Tracking.* 2020.
+9. NVIDIA. [JetPack SDK](https://developer.nvidia.com/embedded/jetpack) · [TensorRT](https://developer.nvidia.com/tensorrt).
+10. NVIDIA. [JetBot](https://github.com/NVIDIA-AI-IOT/jetbot).
+
+---
+
+## 9. License / 开源协议
+
+This repository is released under the [MIT License](LICENSE).
